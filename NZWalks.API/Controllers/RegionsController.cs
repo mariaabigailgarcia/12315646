@@ -9,9 +9,10 @@ using NZWalks.API.Repositories;
 
 namespace NZWalks.API.Controllers
 {
-    // https://localhost:1234/api/regions
+    // http://localhost:5249/api/regions
     [Route("api/[controller]")]
     [ApiController]
+    // [Authorize]
     public class RegionsController : ControllerBase
     {
         private readonly NZWalksDbContext dbContext;

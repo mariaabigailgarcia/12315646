@@ -45,6 +45,10 @@ namespace NZWalks.API.Controllers
                         return Ok("User was registered! Please login.");
                     }
                 }
+                else
+                {
+                    return Ok("User was registered.Log in!");
+                }
             }
 
             return BadRequest("Something went wrong");
